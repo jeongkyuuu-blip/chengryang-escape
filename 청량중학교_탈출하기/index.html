@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>청량중학교 탈출하기</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+
+  <!-- 타이틀 -->
+  <div id="title" class="screen">
+    <h1>청량중학교 탈출하기</h1>
+    <p class="sub">금요일 6교시. 종례가 시작되지 않는다…</p>
+    <div class="btns">
+      <button id="btn-new">새 게임</button>
+      <button id="btn-continue">이어하기</button>
+    </div>
+    <p class="hint">클릭·터치·스페이스로 대사를 넘기고, 숫자키 1~4로 선택지를 골라요<br>게임을 시작하면 긴장감 있는 배경음악이 재생돼요</p>
+  </div>
+
+  <!-- 캐릭터 만들기 -->
+  <div id="create" class="screen hidden">
+    <h2>나는 누구인가</h2>
+    <div class="row"><label>학년</label><div id="sel-grade" class="chips"></div></div>
+    <div class="row"><label>반</label><div id="sel-class" class="chips"></div></div>
+    <div class="row"><label>성별</label><div id="sel-gender" class="chips"></div></div>
+    <div class="row"><label>이름</label><input id="in-name" maxlength="6" placeholder="이름(최대 6자)"></div>
+    <div id="traits"></div>
+    <div class="btns"><button id="btn-start">게임 시작</button><button id="btn-back">뒤로</button></div>
+  </div>
+
+  <div id="confirm" class="screen hidden">
+    <div class="box"><p>저장된 데이터가 있어요.<br>새 게임을 시작하면 기존 저장이 덮어써져요.<br>정말 새로 시작할까요?</p>
+    <div class="btns"><button id="cf-yes">덮어쓰고 시작</button><button id="cf-no">취소</button></div></div>
+  </div>
+
+  <!-- 게임 화면 -->
+  <div id="game" class="hidden">
+    <div id="scene">
+      <div id="place"></div>
+      <div id="hud"><span id="hud-hp"></span><button id="btn-bgm" aria-label="배경음악 켜고 끄기">♪ 음악 끄기</button><button id="btn-menu">메뉴</button></div>
+      <div id="cast"></div>
+      <div id="flash"></div>
+    </div>
+    <div id="textbox">
+      <div id="who"></div>
+      <div id="said"></div>
+      <span id="more">▼</span>
+    </div>
+    <div id="panel" class="hidden">
+      <div id="p-goal"></div>
+      <div id="p-opts"></div>
+      <div id="p-dice"></div>
+      <div id="p-calc"></div>
+      <div id="p-btns" class="btns"></div>
+    </div>
+  </div>
+
+  <div id="menu" class="overlay hidden">
+    <div class="box">
+      <div id="menu-body"></div>
+      <div class="btns"><button id="m-save">저장</button><button id="m-title">타이틀로</button><button id="m-close">닫기</button></div>
+    </div>
+  </div>
+
+  <div id="fade"></div>
+</div>
+
+<script src="js/traits.js"></script>
+<script src="js/dice.js"></script>
+<script src="js/npcs.js"></script>
+<script src="js/beliefs.js"></script>
+<script src="js/story.js"></script>
+<script src="js/places.js"></script>
+<script src="js/scenes1.js"></script>
+<script src="js/scenes2.js"></script>
+<script src="js/scenes3.js"></script>
+<script src="js/scenes4.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/bgm.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
